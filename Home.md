@@ -8,6 +8,9 @@ The Account API provides access to several different account options. Account na
 ### [Array API](https://github.com/marlais/Alveo/wiki/Array-API)
 The Array API provides access to several different expanded array options. Copy, Dimension, Maximum, Minimum, etc.
 
+### [Constants API](https://github.com/marlais/Alveo/wiki/Constants-API)
+The Constants File provides access to a number of constants used by Alveo. Price, Market Info, Colors, etc.
+
 ### [File API](https://github.com/marlais/Alveo/wiki/File-API)
 The File API allows access to several different file operations. Opening, Closing, and Reading a file, etc.
 
@@ -25,9 +28,6 @@ The Time Series API provides access to receive information from a specific time 
 
 ### [Trading API](https://github.com/marlais/Alveo/wiki/Trading-API)
 The Trading API provides access to several different order operations. Opening and closing a position, retrieving order information, etc.
-
-### [Constants API](https://github.com/marlais/Alveo/wiki/Constants-API)
-The Constants File provides access to a number of constants used by Alveo. Price, Market Info, Colors, etc.
 
 ### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Instructions-and-Tips-for-building-Expert-Advisors-and-Custom-Indicators-for-Alveo)
 This page has Instructions and Tips for building Expert Advisors and Custom Indicators for Alveo.
