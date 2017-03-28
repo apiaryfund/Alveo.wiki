@@ -23,11 +23,12 @@ The Helper API provides many different helper methods to use. Char to string, In
 ### [Indicator API](https://github.com/marlais/Alveo/wiki/Indicator-API)
 The Indicator API provides one with the ability to use Technical Indicators. Referencing MACD, etc.
 
+### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Instructions-and-Tips-for-building-Expert-Advisors-and-Custom-Indicators-for-Alveo)
+This page has Instructions and Tips for building Expert Advisors and Custom Indicators for Alveo.
+
 ### [TimeSeries API](https://github.com/marlais/Alveo/wiki/Timeseries-API)
 The Time Series API provides access to receive information from a specific time series. Lowest value, Highest value, etc.
 
 ### [Trading API](https://github.com/marlais/Alveo/wiki/Trading-API)
 The Trading API provides access to several different order operations. Opening and closing a position, retrieving order information, etc.
 
-### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Instructions-and-Tips-for-building-Expert-Advisors-and-Custom-Indicators-for-Alveo)
-This page has Instructions and Tips for building Expert Advisors and Custom Indicators for Alveo.
