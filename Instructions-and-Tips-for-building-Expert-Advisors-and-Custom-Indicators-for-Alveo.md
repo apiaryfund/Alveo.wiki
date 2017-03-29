@@ -7,7 +7,7 @@
 
 * Step #3: From the Alveo Github repository https://github.com/apiaryfund/Alveo, download and extract the Alveo Code and AlveoSampleSolutions files from there.
 
-* Step #4: Locate the AlveoSampleSolution.sln file and double click on it to bring up Visual Studio 2017 and load the solution into Visual Studio. Under the Visual Studio's Build menu, select Rebuild Solution to build the Alveo Sample application.
+* Step #4: Locate the AlveoSampleSolution.sln file in your extract directory and double click on the sln file to load the solution into Visual Studio 2017. Under the Visual Studio's Build menu, select Rebuild Solution to build the Alveo Sample application.
 
 
 More to Come...
