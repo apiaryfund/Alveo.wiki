@@ -5,4 +5,7 @@
 
 * Step #2: Download and install the most recent Alveo platform application from: https://apiaryfund.com/software.
 
+* Step #3: From the Alveo Github repository https://github.com/apiaryfund/Alveo, download the Alveo Coe and Sample Files from there.
+
+
 More to Come...
