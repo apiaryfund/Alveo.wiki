@@ -8,6 +8,9 @@ The Account API provides access to several different account options. Account na
 ### [Array API](https://github.com/marlais/Alveo/wiki/Array-API)
 The Array API provides access to several different expanded array options. Copy, Dimension, Maximum, Minimum, etc.
 
+### [Captured Market Data](https://github.com/marlais/Alveo/wiki/Captured Market Data-API)
+Market Data captured in *.CSV formatted files for Back Testing.
+
 ### [Constants API](https://github.com/marlais/Alveo/wiki/Constants-API)
 The Constants File provides access to a number of constants used by Alveo. Price, Market Info, Colors, etc.
 
